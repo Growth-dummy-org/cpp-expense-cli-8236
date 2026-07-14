@@ -1,0 +1,3 @@
+*.o
+expense
+.DS_Store
